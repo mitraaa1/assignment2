@@ -10,7 +10,7 @@ app = FastAPI(
     root_path=os.getenv("ROOT_PATH", "/GitOps-Starter"),
 )
 
-
+##testing pull request
 @app.get("/")
 async def root():
     """Root endpoint returning a welcome message."""
